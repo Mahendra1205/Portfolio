@@ -47,67 +47,17 @@ function Orb() {
 export default function Home() {
   return (
     <div className="relative overflow-hidden" data-testid="page-home">
-      <div className="absolute inset-0 grid-glow" />
-      <div className="absolute inset-0 dot-grid" />
 
-      <header className="relative mx-auto flex w-full max-w-6xl items-center justify-between px-5 py-5 md:px-8">
-        <div className="flex items-center gap-3" data-testid="brand">
-          <div
-            className="h-9 w-9 rounded-xl glass glow-ring grid place-items-center"
-            data-testid="img-logo"
-          >
-            <Sparkles className="h-4 w-4 text-neon-cyan" strokeWidth={2.2} />
-          </div>
-          <div className="leading-tight">
-            <div className="text-sm font-semibold tracking-wide" data-testid="text-brand-name">
-              Neon Rave
-            </div>
-            <div
-              className="text-xs text-muted-foreground font-mono"
-              data-testid="text-brand-tag"
-            >
-              portfolio.exe
-            </div>
-          </div>
-        </div>
 
-        <nav className="hidden items-center gap-1 md:flex" data-testid="nav-primary">
-          <NavLink href="/about" label="About" />
-          <NavLink href="/experience" label="Experience" />
-          <NavLink href="/skills" label="Skills" />
-          <NavLink href="/education" label="Education" />
-          <NavLink href="/contact" label="Contact" />
-        </nav>
 
-        <div className="flex items-center gap-2">
-          <Button
-            asChild
-            variant="outline"
-            className="glass border-white/15 text-foreground hover:bg-white/10"
-            data-testid="button-view-work"
-          >
-            <Link href="/experience">View work</Link>
-          </Button>
-          <Button
-            asChild
-            className="btn-neon bg-white/10 text-foreground border border-white/15 hover:bg-white/15"
-            data-testid="button-contact"
-          >
-            <Link href="/contact">
-              Contact
-              <ArrowRight className="ml-2 h-4 w-4" />
-            </Link>
-          </Button>
-        </div>
-      </header>
 
-      <main className="relative mx-auto w-full max-w-6xl px-5 pb-18 pt-8 md:px-8 md:pb-24 md:pt-14">
-        <div className="grid items-center gap-10 md:grid-cols-[1.15fr_0.85fr]">
+      <main className="relative mx-auto w-full max-w-4xl px-5 pb-18 pt-8 md:px-8 md:pb-24 md:pt-14 text-center">
+        <div className="flex flex-col items-center justify-center gap-10">
           <motion.div
             variants={container}
             initial="hidden"
             animate="show"
-            className="space-y-7"
+            className="space-y-7 flex flex-col items-center"
           >
             <motion.div variants={item} className="flex flex-wrap items-center gap-2">
               <Badge
@@ -115,14 +65,14 @@ export default function Home() {
                 data-testid="badge-status"
               >
                 <span className="mr-2 inline-block h-1.5 w-1.5 rounded-full bg-neon-lime" />
-                Available for collabs
+                Open to Work
               </Badge>
               <Badge
                 variant="secondary"
                 className="glass border-white/10 text-foreground"
                 data-testid="badge-role"
               >
-                Creative dev \u00b7 UI motion \u00b7 3D vibes
+                AI/ML Engineer \u00b7 Data Scientist
               </Badge>
             </motion.div>
 
@@ -131,18 +81,17 @@ export default function Home() {
               className="text-balance text-4xl font-semibold tracking-tight md:text-6xl"
               data-testid="text-hero-title"
             >
-              Building
-              <span className="gradient-text neon-text"> loud</span>,
-              <span className="gradient-text neon-text"> glowing</span> experiences.
+              Aspiring
+              <span className="gradient-text neon-text"> AI/ML</span>
+              <span className="gradient-text neon-text"> Engineer</span>
             </motion.h1>
 
             <motion.p
               variants={item}
-              className="max-w-xl text-pretty text-base leading-relaxed text-muted-foreground md:text-lg"
+              className="max-w-xl text-pretty text-base leading-relaxed text-muted-foreground md:text-lg mx-auto"
               data-testid="text-hero-subtitle"
             >
-              Gen\u2011Z rave energy, cyberpunk polish. I design and ship interfaces with
-              motion, depth, and a little chaos \u2014 without losing clarity.
+              I am an aspiring AI/ML Engineer open to work. Passionate about building intelligent systems and solving real-world problems.
             </motion.p>
 
             <motion.div
@@ -166,73 +115,13 @@ export default function Home() {
               </Button>
             </motion.div>
 
-            <motion.div
-              variants={item}
-              className="grid grid-cols-2 gap-3 md:grid-cols-4"
-              data-testid="grid-metrics"
-            >
-              <Stat label="Projects" value="18+" testId="stat-projects" />
-              <Stat label="Experiments" value="42" testId="stat-experiments" />
-              <Stat label="Collabs" value="10" testId="stat-collabs" />
-              <Stat label="Ship speed" value="Fast" testId="stat-speed" />
-            </motion.div>
+
           </motion.div>
 
-          <motion.div
-            initial={{ opacity: 0, scale: 0.96 }}
-            animate={{ opacity: 1, scale: 1 }}
-            transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
-            className="mx-auto w-full max-w-md"
-          >
-            <div className="glass rounded-3xl border border-white/12 p-5 md:p-6" data-testid="card-hero">
-              <div className="flex items-center justify-between">
-                <div>
-                  <div className="text-sm font-semibold" data-testid="text-hero-card-title">
-                    Live preview
-                  </div>
-                  <div
-                    className="text-xs text-muted-foreground font-mono"
-                    data-testid="text-hero-card-subtitle"
-                  >
-                    neon object \u00b7 ambient glow
-                  </div>
-                </div>
-                <div className="text-xs text-muted-foreground" data-testid="text-hero-card-hint">
-                  drag? soon
-                </div>
-              </div>
-              <div className="mt-5">
-                <Orb />
-              </div>
-              <div className="mt-5 grid grid-cols-3 gap-2" data-testid="grid-hero-tags">
-                <MiniTag label="React" />
-                <MiniTag label="Motion" />
-                <MiniTag label="3D" />
-              </div>
-            </div>
-          </motion.div>
+
         </div>
 
-        <div className="mt-16 grid gap-4 md:grid-cols-3" data-testid="grid-feature-cards">
-          <FeatureCard
-            title="Motion-first UI"
-            body="Transitions, hover physics, and scroll reveals. Everything feels alive."
-            chip="Framer Motion"
-            testId="card-feature-motion"
-          />
-          <FeatureCard
-            title="Neon glass system"
-            body="A reusable glass + glow style that keeps the chaos consistent."
-            chip="Design system"
-            testId="card-feature-glass"
-          />
-          <FeatureCard
-            title="Polished performance"
-            body="Optimized layouts and lightweight components for smooth vibes on mobile."
-            chip="Vite + React"
-            testId="card-feature-performance"
-          />
-        </div>
+
       </main>
 
       <footer className="relative mx-auto w-full max-w-6xl px-5 pb-10 md:px-8">

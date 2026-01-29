@@ -11,6 +11,7 @@ import Experience from "./pages/experience";
 import Skills from "./pages/skills";
 import Education from "./pages/education";
 import Contact from "./pages/contact";
+import Navbar from "./components/navbar";
 
 function Router() {
   return (
@@ -51,8 +52,13 @@ function App() {
     <QueryClientProvider client={queryClient}>
       <TooltipProvider>
         <Toaster />
+        <div className="absolute inset-0 grid-glow pointer-events-none" />
+        <div className="absolute inset-0 dot-grid pointer-events-none" />
         <div className="noise-overlay" data-testid="overlay-noise" />
-        <AnimatedRoutes />
+        <Navbar />
+        <main className="min-h-screen relative">
+          <AnimatedRoutes />
+        </main>
       </TooltipProvider>
     </QueryClientProvider>
   );

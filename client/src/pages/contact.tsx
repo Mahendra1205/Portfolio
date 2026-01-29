@@ -39,21 +39,21 @@ export default function Contact() {
 
   return (
     <div className="relative" data-testid="page-contact">
-      <div className="absolute inset-0 grid-glow" />
+
 
       <div className="relative mx-auto w-full max-w-6xl px-5 py-10 md:px-8 md:py-16">
         <Header
           eyebrow="Contact"
-          title="Send a signal"
-          description="Drop a message. In this prototype, we validate and show success — no database yet."
+          title="Get in Touch"
+          description="Feel free to reach out for collaborations or project inquiries."
         />
 
-        <div className="mt-10 grid gap-6 md:grid-cols-[1fr_0.9fr]">
+        <div className="mt-10 flex flex-col items-center gap-8 max-w-2xl mx-auto">
           <motion.div
             initial={{ opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.55, ease: [0.22, 1, 0.36, 1] }}
-            className="glass rounded-3xl border border-white/10 p-6"
+            className="glass rounded-3xl border border-white/10 p-6 w-full"
             data-testid="card-contact-form"
           >
             <Form {...form}>
@@ -150,21 +150,11 @@ export default function Contact() {
             </Form>
           </motion.div>
 
-          <div className="space-y-4" data-testid="stack-contact-side">
+          <div className="w-full" data-testid="stack-contact-side">
             <SideCard
-              title="Fastest reply"
-              body="Email is best. If you include a link to a reference vibe, I’ll match it."
-              testId="card-contact-fast"
-            />
-            <SideCard
-              title="What to include"
-              body="Scope, timeline, budget range, and any must-have interactions."
-              testId="card-contact-include"
-            />
-            <SideCard
-              title="Current status"
-              body="Frontend prototype with validation + success animation."
-              testId="card-contact-status"
+              title="Connect via Socials"
+              body="LinkedIn: www.linkedin.com/in/mahendra-k1205"
+              testId="card-contact-socials"
             />
           </div>
         </div>

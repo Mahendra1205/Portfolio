@@ -6,36 +6,36 @@ import { ChevronDown } from "lucide-react";
 
 const data = [
   {
-    role: "Frontend Engineer",
-    company: "Neon Studio",
-    timeframe: "2024 \u2192 Now",
-    stack: ["React", "TypeScript", "Motion", "Design Systems"],
+    role: "GradeBoard Agent",
+    company: "Agentic AI System",
+    timeframe: "Project",
+    stack: ["Agentic AI", "FastAPI", "SQLite", "Dashboard"],
     bullets: [
-      "Built a component system that scaled from 0 \u2192 40+ screens.",
-      "Improved performance by trimming heavy UI patterns and optimizing render paths.",
-      "Created motion guidelines so interactions feel consistent across the app.",
+      "Developed an AI agent that interprets user intent to execute CRUD and analytical operations autonomously.",
+      "Designed a layered architecture (UI → AI Agent → FastAPI Backend → SQLite) with real-time analytics.",
+      "Implemented interactive dashboards to support data-driven academic decision-making.",
     ],
   },
   {
-    role: "Creative Developer",
-    company: "Holo Labs",
-    timeframe: "2022 \u2192 2024",
-    stack: ["Three.js", "WebGL", "UX", "Prototyping"],
+    role: "Cricket Player Prediction",
+    company: "ML Project",
+    timeframe: "2025",
+    stack: ["Python", "Scikit-learn", "Pandas", "Matplotlib"],
     bullets: [
-      "Prototyped 3D hero sections and interactive product demos.",
-      "Worked closely with design to translate concepts into shippable UI.",
-      "Built reusable animation primitives for quick iteration.",
+      "Collaborated to build an ML model predicting player performance using historical match data.",
+      "Utilized Python ecosystem (Pandas, NumPy, Scikit-learn) for data processing and model training.",
+      "Analyzed historical data to improve prediction accuracy.",
     ],
   },
   {
-    role: "UI Engineer",
-    company: "Synth Apps",
-    timeframe: "2021 \u2192 2022",
-    stack: ["React", "Tailwind", "Accessibility", "Testing"],
+    role: "AgriMitra",
+    company: "IMPULSE Hackathon",
+    timeframe: "05/2025",
+    stack: ["HTML", "CSS", "Web Dev", "Teamwork"],
     bullets: [
-      "Shipped a responsive dashboard used by thousands of users.",
-      "Improved accessibility by standardizing semantics and focus states.",
-      "Led UI refactors that reduced visual bugs and CSS bloat.",
+      "Created a webpage called 'AgriMitra' during a hackathon by SJBIT, Bangalore.",
+      "Achieved Top 15 placement among competing teams.",
+      "Collaborated in a team of 4 to design and implement the frontend.",
     ],
   },
 ];
@@ -45,13 +45,13 @@ export default function Experience() {
 
   return (
     <div className="relative" data-testid="page-experience">
-      <div className="absolute inset-0 grid-glow" />
+
 
       <div className="relative mx-auto w-full max-w-6xl px-5 py-10 md:px-8 md:py-16">
         <Header
-          eyebrow="Experience"
-          title="Timeline, but make it neon"
-          description="Expandable roles with the tech stack and impact highlights."
+          eyebrow="Portfolio"
+          title="My Projects"
+          description="A showcase of AI/ML projects, academic management systems, and web experiments."
         />
 
         <div className="mt-10 grid gap-4" data-testid="list-experience">
@@ -75,7 +75,7 @@ export default function Experience() {
                   data-testid={`button-toggle-experience-${idx}`}
                 >
                   <div>
-                    <div className="text-sm font-mono text-muted-foreground" data-testid={`text-experience-time-${idx}`}>
+                    <div className="text-sm font-mono text-neon-cyan" data-testid={`text-experience-time-${idx}`}>
                       {item.timeframe}
                     </div>
                     <div className="mt-1 text-xl font-semibold tracking-tight" data-testid={`text-experience-role-${idx}`}>
@@ -91,7 +91,7 @@ export default function Experience() {
                       {item.stack.slice(0, 3).map((s) => (
                         <Badge
                           key={s}
-                          className="glass border-white/10"
+                          className="glass border-white/10 text-neon-cyan"
                           data-testid={`badge-experience-${idx}-${s.toLowerCase()}`}
                         >
                           {s}
@@ -99,9 +99,8 @@ export default function Experience() {
                       ))}
                     </div>
                     <ChevronDown
-                      className={`h-4 w-4 text-foreground/80 transition-transform ${
-                        isOpen ? "rotate-180" : "rotate-0"
-                      }`}
+                      className={`h-4 w-4 text-foreground/80 transition-transform ${isOpen ? "rotate-180" : "rotate-0"
+                        }`}
                       strokeWidth={2.2}
                       data-testid={`icon-experience-chevron-${idx}`}
                     />
@@ -123,7 +122,7 @@ export default function Experience() {
                           {item.stack.map((s) => (
                             <Badge
                               key={s}
-                              className="glass border-white/10"
+                              className="glass border-white/10 text-neon-cyan"
                               data-testid={`badge-experience-full-${idx}-${s.toLowerCase()}`}
                             >
                               {s}

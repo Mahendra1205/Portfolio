@@ -4,35 +4,35 @@ import { Card } from "@/components/ui/card";
 
 const steps = [
   {
-    title: "I started with curiosity",
-    body: "Tinkering, remixing, breaking things on purpose \u2014 then learning why it broke.",
-    year: "2019",
+    title: "Started Engineering in AI & ML",
+    body: "Pursuing BE in CSE (Artificial Intelligence & Machine Learning) at Maharaja Institute of Technology Mysore.",
+    year: "2023",
   },
   {
-    title: "Fell in love with UI motion",
-    body: "Design that moves earns attention. Design that feels earns trust.",
-    year: "2021",
+    title: "Hackathon & Projects",
+    body: "Built 'AgriMitra' at IMPULSE hackathon and developed predictive ML models.",
+    year: "2025",
   },
   {
-    title: "Now I build loud + clear",
-    body: "Cyberpunk visuals, but with readable hierarchy and real product thinking.",
-    year: "Now",
+    title: "Leadership & Volunteering",
+    body: "Led 'Namma Mysuru, Swacha Mysuru' campaign (70+ team) and headed the COSMIC editorial board.",
+    year: "2025",
   },
 ];
 
 export default function About() {
   return (
     <div className="relative" data-testid="page-about">
-      <div className="absolute inset-0 grid-glow" />
+
 
       <div className="relative mx-auto w-full max-w-6xl px-5 py-10 md:px-8 md:py-16">
         <Header
           eyebrow="About"
-          title="A timeline of the glow-up"
-          description="A quick story arc \u2014 the pieces that shaped my work style and taste."
+          title="My Journey"
+          description="A look into my background, project milestones, and professional growth."
         />
 
-        <div className="mt-10 grid gap-6 md:grid-cols-[1fr_1.1fr]">
+        <div className="mt-10 grid gap-10 md:grid-cols-2 items-start">
           <motion.div
             initial={{ opacity: 0, y: 18 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -41,29 +41,26 @@ export default function About() {
             className="glass rounded-3xl border border-white/10 p-6"
             data-testid="card-about-bio"
           >
-            <div className="text-sm font-mono text-muted-foreground" data-testid="text-about-kicker">
-              vibe check
-            </div>
+
             <div className="mt-2 text-2xl font-semibold tracking-tight" data-testid="text-about-name">
-              Hi, I\u2019m Your Name
+              Hi, I’m Mahendra K
             </div>
             <div className="mt-3 text-sm leading-relaxed text-muted-foreground" data-testid="text-about-bio">
-              I build interfaces that feel like music: rhythm, tension, release. I love neon
-              gradients, glassy surfaces, and motion that responds like it\u2019s alive.
+              I build intelligent systems that solve real problems. I love blending data science with clean engineering, and I’m always learning new architectures.
             </div>
 
             <div className="mt-5 flex flex-wrap gap-2" data-testid="row-about-badges">
-              <Badge className="glass border-white/10" data-testid="badge-about-1">
-                React
+              <Badge className="glass border-white/10 text-neon-cyan" data-testid="badge-about-1">
+                Python
               </Badge>
-              <Badge className="glass border-white/10" data-testid="badge-about-2">
-                Motion
+              <Badge className="glass border-white/10 text-neon-cyan" data-testid="badge-about-2">
+                ML/AI
               </Badge>
-              <Badge className="glass border-white/10" data-testid="badge-about-3">
-                Design Systems
+              <Badge className="glass border-white/10 text-neon-cyan" data-testid="badge-about-3">
+                Leadership
               </Badge>
-              <Badge className="glass border-white/10" data-testid="badge-about-4">
-                Three.js (soon)
+              <Badge className="glass border-white/10 text-neon-cyan" data-testid="badge-about-4">
+                Analytical Thinking
               </Badge>
             </div>
           </motion.div>
@@ -83,7 +80,7 @@ export default function About() {
                   <div className="text-base font-semibold" data-testid={`text-about-step-title-${idx}`}>
                     {s.title}
                   </div>
-                  <Badge className="glass border-white/10 font-mono" data-testid={`badge-about-year-${idx}`}>
+                  <Badge className="glass border-white/10 font-mono text-neon-cyan" data-testid={`badge-about-year-${idx}`}>
                     {s.year}
                   </Badge>
                 </div>
@@ -95,11 +92,7 @@ export default function About() {
           </div>
         </div>
 
-        <div className="mt-10 grid gap-4 md:grid-cols-3" data-testid="grid-about-stats">
-          <GlowCard title="Craft" body="Clean hierarchy + loud visuals." testId="card-about-craft" />
-          <GlowCard title="Motion" body="Micro-interactions everywhere." testId="card-about-motion" />
-          <GlowCard title="Systems" body="Reusable styles, consistent vibe." testId="card-about-systems" />
-        </div>
+
       </div>
     </div>
   );

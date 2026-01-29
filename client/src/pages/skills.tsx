@@ -2,22 +2,22 @@ import { motion } from "framer-motion";
 import { Badge } from "@/components/ui/badge";
 
 const skills = [
-  { group: "Core", items: ["React", "TypeScript", "Tailwind", "State"] },
-  { group: "Motion", items: ["Framer Motion", "Micro-interactions", "Transitions"] },
-  { group: "3D", items: ["Three.js", "R3F", "Shaders"] },
-  { group: "Craft", items: ["Typography", "Layout", "Design Systems"] },
+  { group: "Languages", items: ["Python", "C", "C++", "Java"] },
+  { group: "Web Dev", items: ["HTML", "CSS"] },
+  { group: "CS Fundamentals", items: ["OOPS", "SQL", "DSA"] },
+  { group: "Soft Skills", items: ["Leadership", "Teamwork", "Time Management", "Analytical Thinking"] },
 ];
 
 export default function Skills() {
   return (
     <div className="relative" data-testid="page-skills">
-      <div className="absolute inset-0 grid-glow" />
+
 
       <div className="relative mx-auto w-full max-w-6xl px-5 py-10 md:px-8 md:py-16">
         <Header
           eyebrow="Skills"
-          title="The stack that makes it glow"
-          description="A grid of skills with hover energy and tiny moments of delight."
+          title="Technical Proficiency"
+          description="A detailed breakdown of my technical toolkit and soft skills."
         />
 
         <div className="mt-10 grid gap-4 md:grid-cols-2" data-testid="grid-skills">
@@ -56,17 +56,7 @@ export default function Skills() {
           ))}
         </div>
 
-        <div className="mt-10 glass rounded-3xl border border-white/10 p-6" data-testid="card-skill-sphere">
-          <div className="text-sm font-mono text-muted-foreground" data-testid="text-skill-sphere-kicker">
-            optional 3D
-          </div>
-          <div className="mt-2 text-xl font-semibold" data-testid="text-skill-sphere-title">
-            Rotating skill sphere (coming next)
-          </div>
-          <div className="mt-2 text-sm text-muted-foreground" data-testid="text-skill-sphere-body">
-            We can swap this panel for a real R3F canvas once you\u2019re happy with the vibe.
-          </div>
-        </div>
+
       </div>
     </div>
   );

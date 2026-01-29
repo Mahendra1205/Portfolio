@@ -4,35 +4,29 @@ import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious
 
 const schools = [
   {
-    name: "University of Neon",
-    degree: "B.S. Computer Science",
-    time: "2018 \u2192 2022",
-    notes: ["HCI + graphics focus", "Led a design club", "Built a WebGL capstone"],
+    name: "Maharaja Institute of Technology Mysore",
+    degree: "BE in CSE (AI & ML)",
+    time: "2023 \u2192 Present",
+    notes: ["Artificial Intelligence & Machine Learning", "Computer Science Engineering"],
   },
   {
-    name: "Synth Bootcamp",
-    degree: "Creative Dev Program",
-    time: "2020",
-    notes: ["Motion systems", "Prototyping", "Rapid shipping"],
-  },
-  {
-    name: "Self-taught",
-    degree: "Internet University",
-    time: "Always",
-    notes: ["Docs diving", "Reverse engineering", "Open-source learning"],
+    name: "BGS PU College, Mysore",
+    degree: "Pre-University Course (PCMC)",
+    time: "Completed",
+    notes: ["Karnataka State Board", "Secured 90%"],
   },
 ];
 
 export default function Education() {
   return (
     <div className="relative" data-testid="page-education">
-      <div className="absolute inset-0 grid-glow" />
+
 
       <div className="relative mx-auto w-full max-w-6xl px-5 py-10 md:px-8 md:py-16">
         <Header
           eyebrow="Education"
-          title="Where the skills were forged"
-          description="A carousel of milestones with tilt-ish energy and glow."
+          title="Academic Background"
+          description="My educational foundation in Computer Science, AI, and Machine Learning."
         />
 
         <div className="mt-10" data-testid="carousel-education">
@@ -59,7 +53,7 @@ export default function Education() {
                           {s.degree}
                         </div>
                       </div>
-                      <Badge className="glass border-white/10 font-mono" data-testid={`badge-education-time-${idx}`}>
+                      <Badge className="glass border-white/10 font-mono text-neon-cyan" data-testid={`badge-education-time-${idx}`}>
                         {s.time}
                       </Badge>
                     </div>
@@ -67,7 +61,7 @@ export default function Education() {
                     <ul className="mt-4 space-y-2 text-sm text-muted-foreground" data-testid={`list-education-notes-${idx}`}>
                       {s.notes.map((n, ni) => (
                         <li key={n} className="flex gap-2" data-testid={`row-education-note-${idx}-${ni}`}>
-                          <span className="mt-1 inline-block h-1.5 w-1.5 rounded-full bg-neon-pink" />
+                          <span className="mt-1 inline-block h-1.5 w-1.5 rounded-full bg-neon-cyan" />
                           <span>{n}</span>
                         </li>
                       ))}
