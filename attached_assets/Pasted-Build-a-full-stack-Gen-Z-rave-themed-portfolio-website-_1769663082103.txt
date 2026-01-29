@@ -1,0 +1,86 @@
+Build a full-stack Gen-Z rave themed portfolio website using:
+
+Frontend:
+- Next.js (App Router)
+- React
+- TypeScript
+- Tailwind CSS
+- Three.js using @react-three/fiber and drei
+- Framer Motion for animations
+- Page transitions (use Framer Motion or View Transitions; do NOT rely on default routing)
+
+Backend:
+- Next.js API routes
+- Prisma ORM
+- MySQL database
+
+Pages required:
+1. Home (landing page)
+2. About
+3. Experience
+4. Skills
+5. Education
+6. Contact
+
+Design theme:
+- Gen-Z rave / cyberpunk aesthetic
+- Neon gradients (cyan, purple, pink, acid green)
+- Dark background
+- Glow effects, glassmorphism cards
+- Grain/noise overlay
+- Big bold modern typography
+
+Home Page:
+- Fullscreen hero section
+- Floating animated 3D object using Three.js
+- Neon gradient headline text
+- Animated CTA buttons
+- Scroll-based reveal animations
+
+About Page:
+- Split layout with animated cards
+- Optional 3D avatar or hologram-style panel
+- Animated timeline of personal journey
+
+Experience Page:
+- Vertical animated timeline
+- Expandable cards with tech stack badges
+- Hover glow effects
+
+Skills Page:
+- Animated skill grid or 3D rotating skill sphere
+- Interactive hover animations
+
+Education Page:
+- Card carousel layout
+- Tilt and glow animations
+
+Contact Page:
+- Animated floating form card
+- Fields: name, email, message
+- Form validation using Zod + React Hook Form
+- Submit stores message in MySQL using Prisma
+- Show success animation after submit
+
+Backend:
+- Prisma schema for contacts table
+- API route /api/contact to save messages
+- Proper error handling
+
+Project Structure:
+- Use Next.js App Router structure
+- Separate reusable components (3D, UI, animations)
+- Tailwind config with custom neon colors and glow utilities
+
+Extras:
+- Smooth page transitions between routes
+- Optimized Three.js canvas performance
+- Mobile responsive design
+- Subtle hover sound effects optional
+
+Provide:
+- Full project file structure
+- Tailwind config
+- Prisma schema
+- Example environment variables
+- Instructions to run locally
